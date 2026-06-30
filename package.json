@@ -1,0 +1,27 @@
+{
+  "name": "todo-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/schteinach/vibe-coding-todo-backend#readme",
+  "bugs": {
+    "url": "https://github.com/schteinach/vibe-coding-todo-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/schteinach/vibe-coding-todo-backend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "mongoose": "^7.5.1"
+  }
+}

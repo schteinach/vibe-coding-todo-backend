@@ -1,0 +1,22 @@
+.claude/
+# 의존성 모듈 (용량이 크고 npm i로 언제든 재설치 가능하므로 제외)
+node_modules/
+
+# 환경 변수 파일 (★중요: Freightos API Key, Secret 등이 저장되는 곳)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 로그 파일 (에러 로그나 실행 기록)
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 운영체제 및 IDE(에디터) 설정 파일
+.DS_Store            # macOS
+Thumbs.db            # Windows
+.vscode/             # VS Code 설정
+.idea/               # WebStorm / IntelliJ 설정
